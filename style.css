@@ -374,11 +374,9 @@ p {
   }
 }
 
-/* ========================
-   Pre-Footer CTA Section
-   ======================== */
+/*  Pre-Footer CTA Section */
 .cta-section {
-  background-color: var(--bg-color); /* The light gray #F5F7FA */
+  background-color: var(--bg-color); 
   padding: 80px 0;
   text-align: center;
 }
@@ -391,9 +389,7 @@ p {
   line-height: 1.2;
 }
 
-/* ========================
-   Footer
-   ======================== */
+/* Footer */
 .footer {
   background-color: #263238; /* Dark charcoal */
   color: #f5f7fa;
@@ -517,7 +513,7 @@ p {
 }
 
 .subscribe-form button:hover {
-  transform: translateX(3px); /* Small arrow interaction */
+  transform: translateX(3px);
 }
 
 /* Mobile Responsiveness */
